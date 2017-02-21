@@ -5,20 +5,20 @@ The Inspector GUI will allow the user to make changes to certain aspects of thei
 ___
 
 **Case Project:**
-* Project Name(String editor)
+* <s>Project Name(String editor)</s>
 * Project Path(String editor)   
 
 ___
 
 **Case Package:**   
-* Package Name(String editor)
+* <s>Package Name(String editor)</s>
 
 ___
 
 **Case Class:**
-* Class Name(String editor)
+* <s>Class Name(String editor)</s>
 * Access Modifier(Bullet list)
-* Extended Class(String editor/GUI setup)
+* <s>Extended Class(GUI setup)</s>
 * Implemented Interfaces(String editor/GUI setup)
 * Enumerated Types(List editor)
 * Imported Classes(String editor)
