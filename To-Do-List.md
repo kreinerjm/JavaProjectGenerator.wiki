@@ -22,25 +22,26 @@ ___
 * Implemented Interfaces(String editor/GUI setup)
 * Enumerated Types(List editor)
 * Imported Classes(String editor)
-* List of Class Variables(List editor)
-* List of Class Methods(List editor)
+* <s>List of Class Variables(GUI setup)</s>
+* <s>List of Class Methods(GUI setup)</s>
 * Abstract Classes(Button toggle)
 
 ___
 
 **Case Method:**   
-* Method Name(String editor)
+* <s>Method Name(String editor)</s>
 * Method Parameters(List editor)
 * Method Return Type(String editor)
 * Access Modifier(Bullet list)
-* Static/Final Keywords(Button toggle)
+* <s>Static/Final Keywords(Button toggle)</s>
+* <s>Abstract Method(Button toggle)</s>
 
 ___
 
 **Case Variable:**   
-* Variable Identifier(String editor)
+* <s>Variable Identifier(String editor)</s>
 * Variable Type(String editor)
 * Access Modifier(Bullet list)
-* Static/Final Keywords(Button toggle)
+* <s>Static/Final Keywords(Button toggle)</s>
 
 ___
