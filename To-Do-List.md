@@ -20,12 +20,13 @@ ___
 * <s>Class Name(String editor)</s>
 * Access Modifier(Bullet list)
 * <s>Extended Class(GUI setup)</s>
-* Implemented Interfaces(String editor/GUI setup)
+* Implemented Interfaces(GUI setup)
 * Enumerated Types(List editor)
 * Imported Classes(String editor)
 * <s>List of Class Variables(GUI setup)</s>
 * <s>List of Class Methods(GUI setup)</s>
 * Abstract Classes(Button toggle)
+* <s>Is Interface(Button toggle)</s>
 
 ___
 
