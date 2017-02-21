@@ -4,13 +4,13 @@ The Inspector GUI will allow the user to make changes to certain aspects of thei
 
 ___
 
-**Case Project:**
+**Case Project:** done   
 * <s>Project Name(String editor)</s>
-* Project Path(String editor)   
+* <s>Project Path(String editor)</s>   
 
 ___
 
-**Case Package:**   
+**Case Package:** done   
 * <s>Package Name(String editor)</s>
 * <s>Package Path(Read Only)</s>   
 
@@ -22,10 +22,10 @@ ___
 * <s>Extended Class(GUI setup)</s>
 * Implemented Interfaces(GUI setup)
 * Enumerated Types(List editor)
-* Imported Classes(String editor)
+* Imported Classes(List editor)
 * <s>List of Class Variables(GUI setup)</s>
 * <s>List of Class Methods(GUI setup)</s>
-* Abstract Classes(Button toggle)
+* <s>Abstract Classes(Button toggle)</s>
 * <s>Is Interface(Button toggle)</s>
 
 ___
@@ -33,7 +33,7 @@ ___
 **Case Method:**   
 * <s>Method Name(String editor)</s>
 * Method Parameters(List editor)
-* Method Return Type(String editor)
+* <s>Method Return Type(String editor)</s>
 * Access Modifier(Bullet list)
 * <s>Static/Final Keywords(Button toggle)</s>
 * <s>Abstract Method(Button toggle)</s>
@@ -42,7 +42,7 @@ ___
 
 **Case Variable:**   
 * <s>Variable Identifier(String editor)</s>
-* Variable Type(String editor)
+* <s>Variable Type(String editor)</s>
 * Access Modifier(Bullet list)
 * <s>Static/Final Keywords(Button toggle)</s>
 
