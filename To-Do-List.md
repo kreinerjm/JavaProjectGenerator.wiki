@@ -12,7 +12,8 @@ ___
 
 **Case Package:**   
 * <s>Package Name(String editor)</s>
-* <s>Package Path(Read Only)</s>
+* <s>Package Path(Read Only)</s>   
+
 ___
 
 **Case Class:**
