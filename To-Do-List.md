@@ -18,7 +18,7 @@ ___
 
 **Case Class:**
 * <s>Class Name(String editor)</s>
-* Access Modifier(Bullet list)
+* <s>Access Modifier(Bullet list)</s>
 * <s>Extended Class(GUI setup)</s>
 * Implemented Interfaces(GUI setup)
 * Enumerated Types(List editor)
@@ -32,9 +32,9 @@ ___
 
 **Case Method:**   
 * <s>Method Name(String editor)</s>
-* Method Parameters(List editor)
+* Method Parameters(GUI setup)
 * <s>Method Return Type(String editor)</s>
-* Access Modifier(Bullet list)
+* <s>Access Modifier(Bullet list)</s>
 * <s>Static/Final Keywords(Button toggle)</s>
 * <s>Abstract Method(Button toggle)</s>
 
@@ -43,7 +43,8 @@ ___
 **Case Variable:**   
 * <s>Variable Identifier(String editor)</s>
 * <s>Variable Type(String editor)</s>
-* Access Modifier(Bullet list)
+* <s>Access Modifier(Bullet list)</s>   
+* Is Parameter(Button toggle)
 * <s>Static/Final Keywords(Button toggle)</s>
 
 ___
