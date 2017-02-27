@@ -21,8 +21,6 @@ ___
 * <s>Access Modifier(Bullet list)</s>
 * <s>Extended Class(GUI setup)</s>
 * Implemented Interfaces(GUI setup)
-* Enumerated Types(List editor)
-* Imported Classes(List editor)
 * <s>List of Class Variables(GUI setup)</s>
 * <s>List of Class Methods(GUI setup)</s>
 * <s>Abstract Classes(Button toggle)</s>
