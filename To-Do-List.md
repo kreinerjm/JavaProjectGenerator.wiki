@@ -1,5 +1,5 @@
 # TO DO LIST
-## Inspector GUI   
+## Inspector GUI: done      
 The Inspector GUI will allow the user to make changes to certain aspects of their project. The contents of the Inspector GUI will differ depending on what view the user is in, and what object they currently have selected. The cases for what should be displayed/edited for each view are outlined here.
 
 ___
@@ -28,9 +28,9 @@ ___
 
 ___
 
-**Case Method:**   
+**Case Method:** done   
 * <s>Method Name(String editor)</s>
-* Method Parameters(GUI setup)
+* <s>Method Parameters(GUI setup)</s>
 * <s>Method Return Type(String editor)</s>
 * <s>Access Modifier(Bullet list)</s>
 * <s>Static/Final Keywords(Button toggle)</s>
