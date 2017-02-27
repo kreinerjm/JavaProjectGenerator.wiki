@@ -10,13 +10,13 @@ ___
 
 ___
 
-**Case Package:** done   
+**Case Package:** done     
 * <s>Package Name(String editor)</s>
 * <s>Package Path(Read Only)</s>   
 
 ___
 
-**Case Class: ** done
+**Case Class:** done    
 * <s>Class Name(String editor)</s>
 * <s>Access Modifier(Bullet list)</s>
 * <s>Extended Class(GUI setup)</s>
@@ -38,11 +38,11 @@ ___
 
 ___
 
-**Case Variable:**   
+**Case Variable:** done   
 * <s>Variable Identifier(String editor)</s>
 * <s>Variable Type(String editor)</s>
 * <s>Access Modifier(Bullet list)</s>   
-* Is Parameter(Button toggle)
+* <s>Is Parameter(Button toggle)</s>
 * <s>Static/Final Keywords(Button toggle)</s>
 
 ___
