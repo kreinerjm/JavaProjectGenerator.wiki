@@ -1,4 +1,4 @@
-# TO DO LIST
+
 ## Inspector GUI: done      
 The Inspector GUI will allow the user to make changes to certain aspects of their project. The contents of the Inspector GUI will differ depending on what view the user is in, and what object they currently have selected. The cases for what should be displayed/edited for each view are outlined here.
 
